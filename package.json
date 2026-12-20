@@ -1,0 +1,35 @@
+{
+  "name": "ai-alley",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test *.test.ts *.test.mjs",
+    "build": "node build.mjs",
+    "start": "node preview.mjs start",
+    "channels": "node channels.mjs",
+    "privacy": "node audit.mjs",
+    "stop": "node preview.mjs stop",
+    "status": "node preview.mjs status",
+    "restart": "node preview.mjs restart",
+    "review": "node review.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "esbuild": "^0.28.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.0"
+  }
+}
